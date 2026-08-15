@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FAF6F0;
+    color: #2A1B18;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Utilities for BiteClub Visual Polish */
+.badge-dot {
+  @apply relative pl-4;
+}
+
+.badge-dot::before {
+  content: '';
+  @apply absolute left-1.5 top-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-sage;
+}
+
+.nav-link-hover {
+  @apply relative py-1 transition-colors duration-200 hover:text-espresso;
+}
+
+.nav-link-hover::after {
+  content: '';
+  @apply absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-espresso transition-all duration-300 ease-out;
+}
+
+.nav-link-hover:hover::after {
+  @apply w-full;
+}
+
+/* Glassmorphism & Floating elements styling */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(230, 223, 213, 0.8);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF6F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9D0C3;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #BFA695;
+}
